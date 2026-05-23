@@ -1,0 +1,124 @@
+<html>
+    <head>
+        <link href="Styles/Stylesheet.css" type="text/css" rel="Stylesheet"/>
+    </head>
+
+    <body>
+        <nav>
+             <ul>
+                <li> <a href="index.html"> Home </a></li>
+                <li> <a href="TimeTravelTips.html"> Time Travel Tips </a></li>
+                <li> <a href="BookATrip.html"> Book a Trip </a></li>
+                <li> <a href="TravelerStories.html"> Traveller Stories </a></li>
+             </ul>
+        </nav>
+
+        <header>
+            <h1>
+                Book a Trip
+            </h1>
+        </header>
+
+        <section class="cotent">
+
+            <article class="BookNow">
+                <form onsubmit="calcTotal(); return false;">
+                    <table class="table1">
+                        <tr>
+                            <td>Traveller name:</td>
+                            <td><input type="text" id="userName" placeholder="Enter your name" required></td>
+                        </tr>
+                        <tr>
+                            <td>Number of travellers:</td>
+                            <td><input type="number" id="numOfTrav" min="1" max="4" required></td>
+                        </tr>
+                        <tr>
+                            <td>Choose your destination era:</td>
+                            <td><select id="destination" required>
+                                <option value="AC">Ancient Egypt (1350 BCE)</option>
+                                <option value="GAP">Golden Age of Piracy (1690s)</option>
+                                <option value="WW">Wild West (1870s)</option>
+                                <option value="RT">Roaring Twenties (1925)</option>
+                                <option value="CM">Cyberpunk Metropolis (2142)</option>
+                                <option value="MC">Martian Colony (2300)</option>
+                            </select></td>
+                        </tr>
+                        <tr>
+                            <td>Length of stay (in local days):</td>
+                            <td><input type="number" id="numOfDays" min="1" max="365" required></td>
+                        </tr>
+                    </table>
+                    <br>
+
+                    <fieldset>
+                        <legend>Preferred time-machine model</legend>
+
+                        <input type="radio" id="classic" name="PreTime" value="classic">Classic DeLorean – 88 mph of style
+                        <br>
+
+                        <input type="radio" id="steampunk" name="PreTime" value="steampunk">Steampunk Portal – Gears, brass, and tea
+                        <br>
+
+                        <input type="radio" id="quantum" name="PreTime" value="quantum">Quantum Suit – Sleek pockets dimensionally bigger on the inside
+                    </fieldset>
+                    <fieldset>
+                        <legend>Optional Temporal Insurance (check all that apply)</legend>
+
+                        <input type="checkbox" name="OptTempo" id="CR">Clone replacement (in case you spontaneously cease to exist)
+                        <br>
+
+                        <input type="checkbox" name="OptTempo" id="HR">Historical rewind (one free do-over, no questions asked)
+                        <br>
+
+                        <input type="checkbox" name="OptTempo" id="BEW">Butterfly-Effect waiver (covers minor timeline hiccups)
+                    </fieldset>
+                    <br>
+                    
+                    <input type="submit" value="Generate Quote">
+                </form>
+            </article>
+            
+            <article class="showQuote">
+                <h2>==Travel Trip Quote==</h2>
+                <h4 id="outName">----</h4>
+                <br>
+
+                <table class="table2">
+                    <tr>
+                        <td>Travellers:</td>
+                        <td id="outTravellers">----</td>
+                    </tr>
+                    <tr>
+                        <td>Duration:</td>
+                        <td id="outDays">----</td>
+                    </tr>
+                    <tr>
+                        <td>Price per person per day:</td>
+                        <td id="outDest">----</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Base Trip Cost:</td>
+                        <td id="outBase">----</td>
+                    </tr>
+                    <tr>
+                        <td>Time Machine Cost:</td>
+                        <td id="outTime">----</td>
+                    </tr>
+                    <tr>
+                        <td>Temporal Insurance:</td>
+                        <td id="outIns">----</td>
+                    </tr>
+                    
+                </table>
+
+                <hr>
+                <p>Total Trip Cost: <span id="outTotal">----</span></p>
+                <hr>
+
+            </article>
+        </section>
+
+        <script src="Scripts/javaScripts.js"></script>
+    </body>
+</html>
